@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv index.markdown index.md)",
+      "Bash(mv about.markdown about.md)",
+      "Bash(bundle exec *)",
+      "Bash(bundle install *)",
+      "Bash(curl -s http://127.0.0.1:4000/feed.xml)",
+      "Bash(gem list *)",
+      "Bash(curl *)",
+      "Bash(grep -o '<audio\\\\|<table\\\\|<img\\\\|MathJax\\\\|\\\\\\\\\\(')",
+      "Bash(grep -cE 'audio|<table|<img|MathJax|\\\\\\\\\\\\\\\\\\\\\\(')",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}

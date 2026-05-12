@@ -1,0 +1,28 @@
+title: 我的博客
+tagline: 技术分享
+email: your-email@example.com
+description: >-
+  学习与技术分享
+baseurl: ""
+url: ""
+lang: zh-CN
+timezone: Asia/Shanghai
+
+github_username: ""
+twitter_username: ""
+
+# Minima theme
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Minima settings — pick a skin: classic, dark, solarized, auto
+minima:
+  skin: classic
+  social:
+    name: 个人博客
+    links:
+      - { platform: github, user_url: "https://github.com/" }
